@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ztL62ok9X7iQ2sEkEA/VZMl+o+t3AQn5vtG9giYXX4g=",
+  "Source": "Battleship.Api",
+  "BasePath": "_content/Battleship.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
